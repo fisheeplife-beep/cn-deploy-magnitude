@@ -1,6 +1,6 @@
 tree=/workspace/cn-deploy-magnitude/data/cli/linux-x64
 bin=/workspace/cn-deploy-magnitude/data/cli/linux-x64/magnitude
-date=2026-12-08 09:37:13 CST
+date=2026-12-08 09:38:04 CST
 PASS LICENSE present
 PASS LICENSE Copyright 2026 Magnitude AI Inc. (Apache-2.0 appendix)
 version_output=0.3.20
@@ -20,9 +20,11 @@ Commands:
   hardware [options]         Show hardware and memory available to local
 PASS magnitude update supports pin/unpin/install
 PASS companion bind intent is loopback (127.0.0.1:10100)
-FAIL magnitude serve did not become ready
-Another `magnitude serve` command is already running. Stop it before starting another.
+PASS magnitude serve became ready
+PASS serve default bind is 127.0.0.1
+PASS GET / on 127.0.0.1:10100 -> 200
+PASS GET /inference/v1/models -> 200 (empty list without models is OK)
 WARN docker absent — Docker Desktop / NVIDIA path Not verified on author box
 WARN no nvidia-smi — GPU load / real chat Not verified
-summary: pass=6 warn=2 fail=1
+summary: pass=10 warn=2 fail=0
 NOT RUN: Windows installer execution, Docker pull/compose, model download, GPU inference, agent wiring

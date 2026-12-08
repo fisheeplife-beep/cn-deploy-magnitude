@@ -49,6 +49,11 @@ else
   pass "companion bind intent is loopback ($MAGNITUDE_BIND:$MAGNITUDE_PORT)"
 fi
 
+# Clear any stale serve from a previous run on this box
+pkill -f "$BIN serve" 2>/dev/null || true
+pkill -f "$(basename "$TREE")/magnitude-service" 2>/dev/null || true
+sleep 1
+
 # Short serve smoke in an isolated HOME
 SMOKE_HOME="$(abs_under_root local/home-smoke)"
 mkdir -p "$SMOKE_HOME"
