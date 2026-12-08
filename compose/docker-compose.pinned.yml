@@ -1,0 +1,21 @@
+# Pin: magnitudedev/magnitude:0.3.20
+# Index digest (manifest list): sha256:7854f7d4312450f4d57689d663ee1f20e1eedbe2f887ce0a077526e613c72560
+# linux/amd64: sha256:23baee6a0ada17e8dc1026bea5265c41164f3835775885f8cbbe504c558574e1
+# linux/arm64: sha256:39ace16082b97650cd557bd19a31aecfde3f51c9093731d57157ddf83298c6ed
+#
+# Prefer digest form so a later retarget of :latest / :0.3.20 cannot silently change what you run.
+# On first start the container prints a network key — treat it as a secret; do not commit it.
+# Bind 127.0.0.1 on the host if only this machine should reach the published port.
+services:
+  magnitude:
+    image: magnitudedev/magnitude@sha256:7854f7d4312450f4d57689d663ee1f20e1eedbe2f887ce0a077526e613c72560
+    container_name: magnitude
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:10100:10100"
+    volumes:
+      - magnitude-data:/data
+    # Uncomment on a host with NVIDIA Container Toolkit / Docker Desktop + NVIDIA:
+    # gpus: all
+volumes:
+  magnitude-data:

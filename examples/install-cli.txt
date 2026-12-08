@@ -1,0 +1,47 @@
+Found existing /workspace/cn-deploy-magnitude/data/downloads/magnitude-cli-only-linux-x64-gnu.tar.gz — will verify before reuse
+got     b3313edc3384e7a6e7da19328d11fea65e205d0877fce23231a46462b5dc5dea
+expect  b3313edc3384e7a6e7da19328d11fea65e205d0877fce23231a46462b5dc5dea
+PASS archive checksum (linux-x64)
+Extracted/copied under /workspace/cn-deploy-magnitude/data/cli/linux-x64
+total 185340
+drwxr-xr-x 2 box box      4096 Dec  8 09:37 .
+drwxr-xr-x 3 box box      4096 Dec  8 09:37 ..
+-rw-r--r-- 1 box box     10762 Jan  1  1970 LICENSE
+-rwxr-xr-x 1 box box     32488 Jan  1  1970 desktop-host.node
+-rwxr-xr-x 1 box box  85018080 Jan  1  1970 magnitude
+-rwxr-xr-x 1 box box     16888 Jan  1  1970 magnitude-command
+-rwxr-xr-x 1 box box 104682976 Jan  1  1970 magnitude-service
+-rw-r--r-- 1 box box       212 Jan  1  1970 update-configuration.json
+-rw-r--r-- 1 box box       160 Jan  1  1970 update-trust.json
+---- magnitude --version ----
+0.3.20
+---- magnitude --help (head) ----
+Usage: magnitude [options] [command]
+
+Options:
+  -v, --version              Print the Magnitude version
+  -h, --help                 display help for command
+
+Commands:
+  app                        Open the Magnitude app
+  status                     Show the Magnitude owner, service, and active-model
+                             status
+  serve                      Run Magnitude in the foreground
+  hardware [options]         Show hardware and memory available to local
+                             inference
+  devices                    Inspect and choose which devices local inference
+                             uses
+  models                     Find, download, and run local models on this
+                             computer
+  hf                         Sign Magnitude in to Hugging Face for gated models,
+                             private repositories, and higher download limits
+  connections                Connect Magnitude models to agent harnesses
+  update [action] [version]  Check, download, install, pin or unpin application
+                             updates
+  docs [topic-id]            Read bundled documentation for Magnitude agents
+
+Do NOT: npm i -g @magnitudedev/cli  (npm latest is still 0.0.15; GitHub formal is 0.3.20)
+Do NOT: curl|sh / irm|iex without --version 0.3.20 / -Version 0.3.20
+Do NOT: follow floating latest / main; magnitude serve auto-updates unless pinned
+Pin after install: magnitude update pin   OR   magnitude update install 0.3.20
+See README.zh-CN.md for Windows + RTX 5060 Ti primary path and Docker digest pin.

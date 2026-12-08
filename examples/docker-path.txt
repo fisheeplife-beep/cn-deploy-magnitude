@@ -1,0 +1,34 @@
+# Magnitude Docker path (print-only) — pin digest, not floating latest
+# Image: magnitudedev/magnitude:0.3.20
+# Index digest: sha256:7854f7d4312450f4d57689d663ee1f20e1eedbe2f887ce0a077526e613c72560
+# linux/amd64: sha256:23baee6a0ada17e8dc1026bea5265c41164f3835775885f8cbbe504c558574e1
+# linux/arm64: sha256:39ace16082b97650cd557bd19a31aecfde3f51c9093731d57157ddf83298c6ed
+
+## Windows Docker Desktop + NVIDIA (WSL2 backend)
+# 1) Install current NVIDIA driver on Windows; enable WSL2 backend + GPU in Docker Desktop.
+# 2) Pull by digest:
+docker pull magnitudedev/magnitude@sha256:7854f7d4312450f4d57689d663ee1f20e1eedbe2f887ce0a077526e613c72560
+
+# 3) Run (host loopback publish; keep the named volume):
+docker run -d --name magnitude --restart unless-stopped --gpus all \
+  -p 127.0.0.1:10100:10100 -v magnitude:/data \
+  magnitudedev/magnitude@sha256:7854f7d4312450f4d57689d663ee1f20e1eedbe2f887ce0a077526e613c72560
+
+# Or: docker compose -f compose/docker-compose.pinned.yml up -d
+# (compose file already pins the index digest; uncomment gpus: all on NVIDIA hosts)
+
+# 4) First start prints a network key — required for calls through the published port.
+#    Copy it once; treat as secret. Volume magnitude holds models + key + identity.
+docker logs magnitude
+docker exec magnitude magnitude --version
+docker exec magnitude magnitude hardware
+docker ps   # wait until healthy
+
+# 5) Open http://127.0.0.1:10100 and sign in with the network key.
+#    API: http://127.0.0.1:10100/inference/v1  (Authorization: Bearer <key>)
+
+## Notes
+- Containers on Windows cannot use AMD/Intel GPUs; NVIDIA needs --gpus all.
+- Docker Desktop VM memory may be lower than host RAM — raise Resources if models look "too large".
+- The container does NOT self-update the image; recreate with the same volume to upgrade.
+- Author box (2026-12-08): no Docker Engine — digests verified over Hub/registry HTTP only.

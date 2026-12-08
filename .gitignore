@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+local/.env
+local/*.txt
+local/*password*
+local/*.key
+local/*.token
+local/home-smoke/
+local/*.log
+data/*
+!data/README.md
+results/
+state/
+*.log
+.DS_Store
+# Upstream clone, Release downloads, extracted CLI stay off git.

@@ -1,0 +1,6 @@
+Existing clone at /workspace/cn-deploy-magnitude/data/upstream-magnitude — fetching tag @magnitudedev/cli@0.3.20
+HEAD is now at 85dcc5a Merge pull request #379 from magnitudedev/changeset-release/main
+HEAD 85dcc5a8670583b4e03d831deba66f7184b13335
+expect 85dcc5a8670583b4e03d831deba66f7184b13335
+PASS shallow clone @magnitudedev/cli@0.3.20 @ 85dcc5a8670583b4e03d831deba66f7184b13335
+179:   Copyright 2026 Magnitude AI Inc.

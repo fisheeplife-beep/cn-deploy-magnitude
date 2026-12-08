@@ -1,0 +1,17 @@
+magnitude-cli-only-linux-x64-gnu.tar.gz
+  got    b3313edc3384e7a6e7da19328d11fea65e205d0877fce23231a46462b5dc5dea
+  expect b3313edc3384e7a6e7da19328d11fea65e205d0877fce23231a46462b5dc5dea
+  PASS
+magnitude-release.json
+  got    a47e55063eecbc264f9dceb3b6bf8b333a2de4bb514db2a1f76163ec63305b2d
+  expect a47e55063eecbc264f9dceb3b6bf8b333a2de4bb514db2a1f76163ec63305b2d
+  PASS
+magnitude-cli-only-windows-x64-msvc.tar.gz
+  got    7b56cfeeb275e13af3a59727aa309c5200a3eab763d36716bb33a2d389567ace
+  expect 7b56cfeeb275e13af3a59727aa309c5200a3eab763d36716bb33a2d389567ace
+  PASS
+magnitude-desktop-windows-x64-0.3.20.exe
+  got    ce820dc9ae492c526b2b28bc992ce71df41456ab37c466bdbdcb9ba7297370f8
+  expect ce820dc9ae492c526b2b28bc992ce71df41456ab37c466bdbdcb9ba7297370f8
+  PASS
+verified 4 archive(s)

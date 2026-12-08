@@ -1,0 +1,12 @@
+cn-deploy-magnitude host snapshot
+date=2026-12-08 09:36:39 CST
+uname=Linux grok-bot-vm-476506444 6.12.113+ #1 SMP PREEMPT_DYNAMIC Wed Nov 25 22:23:42 UTC 2026 x86_64 GNU/Linux
+mem:
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       5.2Gi       4.8Gi       101Mi       6.1Gi        10Gi
+Swap:             0B          0B          0B
+disk:
+/dev/vdb        125G   17G  102G  14% /workspace
+nproc=8
+docker=absent
+nvidia-smi=absent

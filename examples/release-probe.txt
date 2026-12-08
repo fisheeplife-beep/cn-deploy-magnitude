@@ -1,0 +1,17 @@
+tag=@magnitudedev/cli@0.3.20 name=@magnitudedev/cli@0.3.20
+draft=False prerelease=False
+published_at=2026-12-08T00:19:53Z
+PASS formal release (not draft / not pre-release)
+PASS published_at matches pin 2026-12-08T00:19:53Z (= 2026-12-08 08:19:53 Asia/Shanghai)
+  magnitude-cli-only-linux-x64-gnu.tar.gz	88636075	sha256:b3313edc3384e7a6e7da19328d11fea65e205d0877fce23231a46462b5dc5dea
+  magnitude-cli-only-windows-x64-msvc.tar.gz	95570874	sha256:7b56cfeeb275e13af3a59727aa309c5200a3eab763d36716bb33a2d389567ace
+  magnitude-desktop-windows-x64-0.3.20.exe	254685520	sha256:ce820dc9ae492c526b2b28bc992ce71df41456ab37c466bdbdcb9ba7297370f8
+  magnitude-release.json	9143	sha256:a47e55063eecbc264f9dceb3b6bf8b333a2de4bb514db2a1f76163ec63305b2d
+PASS magnitude-cli-only-linux-x64-gnu.tar.gz digest matches pin
+PASS magnitude-cli-only-windows-x64-msvc.tar.gz digest matches pin
+PASS magnitude-desktop-windows-x64-0.3.20.exe digest matches pin
+PASS magnitude-release.json digest matches pin
+pin commit (from tag object / companion): 85dcc5a8670583b4e03d831deba66f7184b13335
+NOTE: do not follow releases/latest or npm @magnitudedev/cli@latest — download by tag @magnitudedev/cli@0.3.20
+tag resolves to commit 85dcc5a8670583b4e03d831deba66f7184b13335
+PASS tag @magnitudedev/cli@0.3.20 -> 85dcc5a8670583b4e03d831deba66f7184b13335

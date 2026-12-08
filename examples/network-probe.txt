@@ -1,0 +1,26 @@
+cn-deploy-magnitude network probe
+date=2026-12-08 09:36:39 CST
+---- upstream / docs ----
+github_repo 200 https://github.com/magnitudedev/magnitude
+release_page 200
+docs_windows 200
+docs_cli_only 200
+docs_docker 200
+docs_network 200
+docs_llms 200
+site 200
+---- official Chinese README / docs paths (gap check) ----
+README.zh-CN.md 404
+README.zh.md 404
+README_CN.md 404
+zh_path 404 https://docs.magnitude.dev/zh
+zh_path 404 https://docs.magnitude.dev/zh-CN
+zh_path 404 https://docs.magnitude.dev/cn
+zh_path 404 https://docs.magnitude.dev/zh/get-started
+zh_path 404 https://magnitude.dev/zh
+---- npm trap (NOT the current GitHub formal line) ----
+npm_pkg 200  # dist-tag latest still 0.0.15 (2026-09-17 Asia/Shanghai); no 0.3.20 on npm
+npm_latest_meta: use curl … | jq '."dist-tags"' — do NOT npm i -g @magnitudedev/cli as the primary path
+---- third-party Chinese (link only; outdated install advice) ----
+macin_top 200  # pushes npm i -g; claims Windows only via WSL — contradicts official native Windows installer
+done

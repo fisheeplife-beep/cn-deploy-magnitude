@@ -1,0 +1,19 @@
+cn-deploy-magnitude verification boundary
+date=2026-12-08 Asia/Shanghai
+author_box=Linux x86_64; no Docker Engine; no nvidia-smi / NVIDIA GPU
+
+Verified on author box:
+- Upstream Apache-2.0 + Copyright 2026 Magnitude AI Inc.
+- Pin @magnitudedev/cli@0.3.20 / 0.3.20 / commit 85dcc5a8670583b4e03d831deba66f7184b13335
+- Release published_at 2026-12-08T00:19:53Z (= 2026-12-08 08:19:53 Asia/Shanghai)
+- SHA-256 of magnitude-release.json, CLI-only linux/windows, Windows desktop exe
+- Docker Hub + registry digests for 0.3.20 (HTTP only)
+- Official ZH README / docs /zh* HTTP 404; npm latest 0.0.15 (no 0.3.20)
+- Shallow clone pin
+- Linux CLI-only: --version 0.3.20; serve bind 127.0.0.1:10100; GET / and /inference/v1/models -> 200
+
+Not verified on author box:
+- Running Windows desktop installer / CLI-only on the user Windows machine
+- RTX 5060 Ti GPU load, model download, real chat
+- docker pull / compose up / --gpus all
+- Agent harness wiring (Pi, OpenClaw, etc.) beyond documenting official links
