@@ -4,6 +4,8 @@ Chinese, follow-along **deployment companion** for [magnitudedev/magnitude](http
 
 **Start here (ZH):** [README.zh-CN.md](./README.zh-CN.md)
 
+Choosing between local inference engines? [local-engine-picker](https://github.com/fisheeplife-beep/local-engine-picker) compares Basalt, Magnitude, TensorFold, and Strata for your OS and GPU, with pinned releases and stale-command warnings. Series index: [cn-deploy](https://github.com/fisheeplife-beep/cn-deploy).
+
 Official docs at [docs.magnitude.dev](https://docs.magnitude.dev) are English-only. This companion pins formal GitHub Release **`@magnitudedev/cli@0.3.20`** (`0.3.20`), verifies SHA-256 for key Windows/Linux assets, pins the official Docker **digest**, and treats **Windows x64 + RTX 5060 Ti** (native installer or Docker Desktop + NVIDIA) as the primary path for the author's target machine.
 
 ### What you get

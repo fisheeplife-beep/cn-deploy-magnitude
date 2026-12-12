@@ -23,6 +23,8 @@ Magnitude 是开源本地推理引擎：把模型分摊到 **GPU / 内存 / SSD*
 
 系列索引：[cn-deploy](https://github.com/fisheeplife-beep/cn-deploy)。
 
+本地推理选型：[local-engine-picker](https://github.com/fisheeplife-beep/local-engine-picker) 会按操作系统和显卡比较 Basalt、Magnitude、TensorFold、Strata 这几个引擎，给出推荐钉版和过时安装命令提示。
+
 ---
 
 ## 验证边界（请先看）
